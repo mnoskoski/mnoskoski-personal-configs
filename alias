@@ -1,0 +1,13 @@
+# bash profile by marcelo
+alias k=kubectl.exe
+alias g=git
+alias ga='git add'
+alias gcmsg='git commit -m'
+alias gl='git pull'
+alias gp='git push'
+alias gst='git status'
+alias gcb='git checkout -b'
+alias gb='git branch'
+alias gco='git checkout'
+alias gcl='git clone --recurse-submodules'
+alias ksc='kubectl config set-context --current --namespace'
